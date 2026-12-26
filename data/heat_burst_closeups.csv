@@ -1,0 +1,9 @@
+sample_id,route_id,source_id,character,close_camera_first_sample_s,wide_camera_first_sample_s,visual_interval_s,sample_step_s
+A1,B02,11916,Alisa,40.10,40.60,0.50,0.10
+A2,B04,11916,Hwoarang,79.85,80.35,0.50,0.10
+A3,B08,11918,Alisa,59.10,59.60,0.50,0.10
+A4,B18,11920,Alisa,8.60,9.00,0.40,0.10
+A5,B21,11920,Lars,55.90,56.40,0.50,0.10
+A6,B27,11921,Bryan,40.10,40.60,0.50,0.10
+A7,B31,11921,Lili,82.20,82.70,0.50,0.10
+A8,B30,11921,Lili,69.00,69.50,0.50,0.10

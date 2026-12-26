@@ -1,0 +1,9 @@
+event_id,route_id,source_id,interaction,preceding_hit_count,following_hit_count,preceding_hit_sample_s,following_hit_sample_s,interval_s,classification,notes
+I01,B01,11916,Wall break,18,19,16.75,19.75,3.00,stage,Includes preceding/following move and transition time; Heat active
+I02,B01,11916,Balcony drop,25,26,23.25,26.75,3.50,stage,Includes preceding/following move and transition time
+I03,B07,11918,Wall break,10,11,37.00,39.50,2.50,stage,No apparent Heat expenditure
+I04,B07,11918,Balcony drop,19,20,44.75,47.75,3.00,stage,No apparent Heat expenditure
+I05,B18,11920,Floor break,3,4,3.75,7.00,3.25,stage,Includes landing and follow-up
+I06,B02,11916,Heat Burst,10,11,39.00,41.00,2.00,heat,Includes activation and follow-up
+I07,B18,11920,Heat Burst,6,7,7.75,9.50,1.75,heat,Includes activation and follow-up
+I08,B01,11916,Dash-like Heat expenditure,26,27,26.75,27.75,1.00,uncertain,Heat Dash candidate only; excluded from verified Heat Burst comparison

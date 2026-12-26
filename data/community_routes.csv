@@ -1,0 +1,32 @@
+﻿route_id,source_clip,first_visible_multi_hit_sample_s,last_damage_change_sample_s,duration_span_s_approx,attacker,defender,final_observed_hits,final_observed_damage,stage_visual_description,heat_evidence,boundary_status,observations
+B01,11916,7.0,31.75,24.75,Bryan,Kuma,42,189,"Palace: glass wall, balcony, lower-level wall",spent,observed end,"Heat active on entry; meter consumed near 27; dash-like animation; wall break inter-hit 3.00s, balcony inter-hit 3.50s; Tornado label at 16s; no Rage Art observed"
+B02,11916,33.25,47.5,14.25,Alisa,Jack-8,23,84,Ruined street: wall blast and wall follow-ups,activation,observed end,Burst close-up near 40.1; later gauge expenditure apparent
+B03,11916,49.5,66.75,17.25,Roger Jr.,Feng,25,120,Volcanic stage: multiple environmental reactions,spent,observed end,"Heat active at entry, depleted near 54; cinematic finisher (Rage Art candidate)"
+B04,11916 + 11917,69.5,11.75,24.0,Hwoarang,Jack-8,39,163,"Palace: glass break, balcony, lower level",activation,joined end,"Clip join verified by matching frame, hit count, total damage and characters; 11916 duration 81.75; Rage Art follows 29 hits; Heat Burst after glass transition"
+B05,11918,1.25,14.0,12.75,Lars,Kuma,18,95,Hangar: wall/gimmick reactions,spent,left censored,Start of uploaded clip already displays 2 hits; counter disappears and returns during edit; duration from stable display
+B06,11918,16.5,30.0,13.5,Paul,Panda,16,124,"Volcanic stage: eruptive floor gimmick, wall",apparent,observed end,Right-side combo counter in Spanish; apparent Heat meter change; action subtype unverified
+B07,11918,32.0,52.25,20.25,Jin,Kuma,28,143,"Palace: glass wall break, balcony drop, lower-level wall",unspent,observed end,"Heat gauge apparently unused throughout; wall break inter-hit 2.50s, balcony inter-hit 3.00s; Tornado label at 50s; no Rage Art observed"
+B08,11918,54.0,71.0,17.0,Alisa,Panda,22,83,Dark cavern: wall/floor reactions,activation,observed end,Burst near 59.1; later meter expenditure apparent; Tornado visible
+B09,11918,72.5,93.5,21.0,Armor King,Kazuya,24,121,Indoor arena: multiple wall reactions,unclear,right censored,"Cinematic finisher near end; final complete recovery not visible, last recorded counter only"
+B10,11919,1.5,12.0,10.5,Lee,Lee,13,94,Ruined street: wall blast,apparent,left censored,Starts with 2 hits at clip boundary; gauge activation appears around 2.5; subtype unverified
+B11,11919,15.0,31.0,16.0,Steve,Kazuya,20,114,Palace: glass wall and balcony transition,apparent,observed end,Brief edited preview of 2-hit/51 damage before continuous route; active-looking gauge; exact use unresolved
+B12,11919,33.0,40.0,7.0,Roger Jr.,Kuma,13,107,Temple: wall interactions,apparent,observed end,Blue/purple Heat active-looking gauge; move subtype unresolved; Tornado label visible
+B13,11919,42.5,52.5,10.0,Roger Jr.,Kuma,18,88,Temple: wall chain,depleted,observed end,Gauge appears already depleted at route entry; no fresh Heat activation or expenditure observed; Tornado visible
+B14,11919,54.5,67.75,13.25,Roger Jr.,Panda,17,94,"Ruins: floor break into lower temple, wall",spent,observed end,Heat active at entry; meter depleted late; no Rage Art observed
+B15,11919,70.0,78.5,8.5,Lee,Lee,16,81,Aquatic/blue arena: wall interactions,apparent,observed end,"Gauge appears activated during route, subtype unverified"
+B16,11919,82.75,92.0,9.25,Steve,Jack-8,22,142,"Pac-themed arena: block wall gimmick, wall",spent,observed end,First multi-hit count delayed; gauge expenditure apparent near 89; duration excludes uncounted opening
+B17,11919 + 11920,93.0,111.5,18.5,Bryan,Kuma,36,159,Lower temple: wall/gimmick chain,spent,joined end,Final pose continues into 11920; meter depleted around 105.5; no duplicate count
+B18,11920,2.75,15.25,12.5,Alisa,Kuma,14,70,"Ruins: floor break into temple, wall",activation,observed end,"Corrected earlier provisional 13-hit/64 result; last hit visible at 15.25; Burst at 8.6; floor break inter-hit 3.25s, Burst inter-hit 1.75s"
+B19,11920,17.0,33.0,16.0,Leroy,Jack-8,26,133,Palace: glass wall and balcony,apparent,observed end,Active-looking Heat gauge; subtype unresolved; Rage Art after 16 hits
+B20,11920,36.75,48.5,11.75,Devil Jin,Jin,13,105,Palace lower level: wall blast and wall,unspent,observed end,Gauge appears unspent; earlier 106 damage reading corrected to 105 from stable final counter
+B21,11920,51.25,68.75,17.5,Lars,Kuma,24,93,Outdoor ruins: floor/gimmick reactions and wall,activation,observed end,Burst at 55.9; later Heat expenditure not independently identified
+B22,11920,71.75,94.25,22.5,Leroy,Jack-8,43,191,Palace: glass wall and balcony,apparent,observed end,Active-looking gauge; no independent Heat subtype verification; Rage Art follows 33 hits
+B23,11920 + 11921,99.5,117.0,17.5,Lidia,Xiaoyu,23,200,Hangar: wall interactions,apparent,joined end,Rage Art follows 17 hits; final 23-hit result continues into 11921; no duplicate count
+B24,11921,1.5,10.5,9.0,Steve,Kazuya,15,108,Paris street/river stage: floor/wall interactions,apparent,observed end,Active-looking gauge; subtype unresolved
+B25,11921,12.0,20.0,8.0,Unidentified,Unidentified,12,99,Urban square: wall interactions,unknown,observed end,Top HUD hidden in edited clip; identity and Heat state not verifiable from sampled HUD
+B26,11921,23.0,29.5,6.5,Lili,Kazuya,10,83,Ruined street: wall blast,unspent,observed end,Gauge appears unspent; Tornado label visible
+B27,11921,31.5,47.25,15.75,Bryan,Xiaoyu,31,126,"Volcanic stage: eruption, wall/follow-ups",activation,observed end,Burst at 40.1; gauge expenditure later; comparable prior showcase
+B28,11921,50.0,60.5,10.5,Lili,Kazuya,13,79,Ice/special stage: visual environmental sequence,apparent,observed end,Meter appears changed; classify stage mechanism and exact Heat action later
+B29,11921,,,,Lili,Kazuya,4,42,Ruined street: short transition insert,unknown,edited fragment,"Brief 4-hit/42 damage counter at 62, separate from next continuous 2-hit/25 route; excluded from duration analyses"
+B30,11921,63.0,72.0,9.0,Lili,Kazuya,15,87,Ruined street: wall,activation,observed end,Burst at 69.0; Tornado label visible
+B31,11921,74.0,86.25,12.25,Lili,Jin,17,80,Outdoor ruins: floor gimmick and wall,activation,right censored,Burst at 82.2; end of upload arrives immediately after last observed hit; no complete ending verified
